@@ -39,6 +39,7 @@ wc_wins = pd.concat([
 ]).value_counts().head(10)
 
 # 5. Top scorelines
+df = df.dropna(subset=["home_score", "away_score"])
 df["scoreline"] = df["home_score"].astype(int).astype(str) + " - " + df["away_score"].astype(int).astype(str)
 scorelines = df["scoreline"].value_counts().head(10)
 
@@ -57,6 +58,11 @@ fig = make_subplots(
         "Most Common Scorelines",
         "International Matches Played Per Year",
     ),
+    specs=[
+        [{"type": "pie"}, {"type": "xy"}],
+        [{"type": "xy"}, {"type": "xy"}],
+        [{"type": "xy"}, {"type": "xy"}],
+    ],
     vertical_spacing=0.12,
     horizontal_spacing=0.1,
 )
