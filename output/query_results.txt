@@ -9,7 +9,7 @@ FIFA World Cup qualification | 8771 | 2.89
 UEFA Euro qualification | 2824 | 2.83
 African Cup of Nations qualification | 2327 | 2.42
 FIFA World Cup | 1057 | 2.83
-Copa América | 869 | 3.14
+Copa Amï¿½rica | 869 | 3.14
 African Cup of Nations | 845 | 2.38
 AFC Asian Cup qualification | 829 | 3.29
 UEFA Nations League | 658 | 2.51
@@ -128,7 +128,7 @@ date | home_team | away_team | home_score | away_score | total_goals | tournamen
 1971-09-13 00:00:00 | Tahiti | Cook Islands | 30.0 | 0.0 | 30.0 | South Pacific Games
 1979-08-30 00:00:00 | Fiji | Kiribati | 24.0 | 0.0 | 24.0 | South Pacific Games
 2001-04-09 00:00:00 | Australia | Tonga | 22.0 | 0.0 | 22.0 | FIFA World Cup qualification
-2006-11-24 00:00:00 | Sápmi | Monaco | 21.0 | 1.0 | 22.0 | Viva World Cup
+2006-11-24 00:00:00 | Sï¿½pmi | Monaco | 21.0 | 1.0 | 22.0 | Viva World Cup
 2013-06-24 00:00:00 | Provence | Tibet | 22.0 | 0.0 | 22.0 | International Tournament of Peoples, Cultures and Tribes
 1966-04-03 00:00:00 | Libya | Oman | 21.0 | 0.0 | 21.0 | Arab Cup
 1997-05-13 00:00:00 | Kazakhstan | Guam | 20.0 | 1.0 | 21.0 | East Asian Games
@@ -150,7 +150,7 @@ Germany | 1035 | 601 | 58.1
 England | 1095 | 628 | 57.4
 Iran | 615 | 349 | 56.7
 Argentina | 1073 | 595 | 55.5
-Ynys Môn | 67 | 37 | 55.2
+Ynys Mï¿½n | 67 | 37 | 55.2
 Tahiti | 242 | 131 | 54.1
 Italy | 893 | 477 | 53.4
 South Korea | 1010 | 539 | 53.4
