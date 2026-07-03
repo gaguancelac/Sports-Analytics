@@ -1,0 +1,183 @@
+
+============================================================
+Query 1: Most played tournaments
+============================================================
+tournament | match_count | avg_goals
+------------------------------------------------------------
+Friendly | 18388 | 2.87
+FIFA World Cup qualification | 8771 | 2.89
+UEFA Euro qualification | 2824 | 2.83
+African Cup of Nations qualification | 2327 | 2.42
+FIFA World Cup | 1057 | 2.83
+Copa América | 869 | 3.14
+African Cup of Nations | 845 | 2.38
+AFC Asian Cup qualification | 829 | 3.29
+UEFA Nations League | 658 | 2.51
+CECAFA Cup | 620 | 2.51
+CFU Caribbean Cup qualification | 606 | 3.51
+Merdeka Tournament | 599 | 3.27
+British Home Championship | 523 | 3.52
+CONCACAF Nations League | 422 | 3.19
+AFC Asian Cup | 421 | 2.66
+
+============================================================
+Query 2: Top 20 teams by matches played
+============================================================
+team | matches_played
+------------------------------------------------------------
+Sweden | 1105
+England | 1095
+Argentina | 1073
+Brazil | 1064
+Germany | 1035
+South Korea | 1010
+Mexico | 1008
+Hungary | 1006
+Uruguay | 973
+France | 940
+Italy | 893
+Poland | 892
+Switzerland | 888
+Netherlands | 883
+Norway | 877
+Denmark | 874
+Thailand | 865
+Austria | 864
+Belgium | 858
+Scotland | 854
+
+============================================================
+Query 3: Top 20 teams by goals scored
+============================================================
+team | total_goals | matches_played | goals_per_match
+------------------------------------------------------------
+England | 2389.0 | 1095 | 2.18
+Germany | 2331.0 | 1035 | 2.25
+Brazil | 2314.0 | 1064 | 2.17
+Sweden | 2178.0 | 1105 | 1.97
+Argentina | 2036.0 | 1073 | 1.9
+Hungary | 2011.0 | 1006 | 2.0
+Netherlands | 1852.0 | 883 | 2.1
+South Korea | 1794.0 | 1010 | 1.78
+Mexico | 1775.0 | 1008 | 1.76
+France | 1728.0 | 940 | 1.84
+Spain | 1607.0 | 787 | 2.04
+Denmark | 1587.0 | 874 | 1.82
+Italy | 1565.0 | 893 | 1.75
+Belgium | 1559.0 | 858 | 1.82
+Austria | 1547.0 | 864 | 1.79
+Uruguay | 1537.0 | 973 | 1.58
+Poland | 1499.0 | 892 | 1.68
+Scotland | 1455.0 | 854 | 1.7
+Japan | 1451.0 | 794 | 1.83
+Thailand | 1390.0 | 865 | 1.61
+
+============================================================
+Query 4: Home vs away vs draw overall
+============================================================
+result | count | percentage
+------------------------------------------------------------
+home_win | 24251 | 49.0
+away_win | 13981 | 28.2
+draw | 11266 | 22.8
+
+============================================================
+Query 5: Goals per match by decade
+============================================================
+decade | matches | avg_goals
+------------------------------------------------------------
+1870 | 13 | 4.54
+1880 | 55 | 5.58
+1890 | 59 | 5.15
+1900 | 138 | 4.16
+1910 | 330 | 4.22
+1920 | 831 | 3.88
+1930 | 1079 | 4.32
+1940 | 833 | 4.34
+1950 | 1651 | 4.0
+1960 | 2971 | 3.48
+1970 | 4133 | 2.97
+1980 | 5025 | 2.53
+1990 | 6944 | 2.78
+2000 | 9526 | 2.8
+2010 | 9787 | 2.74
+2020 | 6123 | 2.71
+
+============================================================
+Query 6: World Cup wins by team
+============================================================
+team | wins
+------------------------------------------------------------
+Brazil | 79
+Germany | 70
+Argentina | 50
+Italy | 45
+France | 43
+England | 35
+Spain | 33
+Netherlands | 32
+Uruguay | 25
+Belgium | 23
+
+============================================================
+Query 7: Highest scoring matches
+============================================================
+date | home_team | away_team | home_score | away_score | total_goals | tournament
+------------------------------------------------------------
+2001-04-11 00:00:00 | Australia | American Samoa | 31.0 | 0.0 | 31.0 | FIFA World Cup qualification
+1971-09-13 00:00:00 | Tahiti | Cook Islands | 30.0 | 0.0 | 30.0 | South Pacific Games
+1979-08-30 00:00:00 | Fiji | Kiribati | 24.0 | 0.0 | 24.0 | South Pacific Games
+2001-04-09 00:00:00 | Australia | Tonga | 22.0 | 0.0 | 22.0 | FIFA World Cup qualification
+2006-11-24 00:00:00 | Sápmi | Monaco | 21.0 | 1.0 | 22.0 | Viva World Cup
+2013-06-24 00:00:00 | Provence | Tibet | 22.0 | 0.0 | 22.0 | International Tournament of Peoples, Cultures and Tribes
+1966-04-03 00:00:00 | Libya | Oman | 21.0 | 0.0 | 21.0 | Arab Cup
+1997-05-13 00:00:00 | Kazakhstan | Guam | 20.0 | 1.0 | 21.0 | East Asian Games
+2005-03-11 00:00:00 | Guam | North Korea | 0.0 | 21.0 | 21.0 | EAFF Championship
+2013-06-23 00:00:00 | Quebec | Tibet | 21.0 | 0.0 | 21.0 | International Tournament of Peoples, Cultures and Tribes
+
+============================================================
+Query 8: Best win rate teams min 50 matches
+============================================================
+team | matches_played | wins | win_rate_pct
+------------------------------------------------------------
+Jersey | 235 | 153 | 65.1
+Brazil | 1064 | 675 | 63.4
+Basque Country | 64 | 39 | 60.9
+Guernsey | 240 | 145 | 60.4
+Isle of Man | 58 | 35 | 60.3
+Spain | 787 | 463 | 58.8
+Germany | 1035 | 601 | 58.1
+England | 1095 | 628 | 57.4
+Iran | 615 | 349 | 56.7
+Argentina | 1073 | 595 | 55.5
+Ynys Môn | 67 | 37 | 55.2
+Tahiti | 242 | 131 | 54.1
+Italy | 893 | 477 | 53.4
+South Korea | 1010 | 539 | 53.4
+Croatia | 400 | 211 | 52.8
+Czech Republic | 363 | 191 | 52.6
+Netherlands | 883 | 455 | 51.5
+Mexico | 1008 | 518 | 51.4
+Russia | 749 | 385 | 51.4
+New Caledonia | 265 | 136 | 51.3
+
+============================================================
+Query 9: Most common scorelines
+============================================================
+scoreline | occurrences
+------------------------------------------------------------
+1.0 - 0.0 | 5103
+1.0 - 1.0 | 4919
+0.0 - 0.0 | 3972
+2.0 - 0.0 | 3840
+2.0 - 1.0 | 3779
+0.0 - 1.0 | 3461
+1.0 - 2.0 | 2552
+3.0 - 0.0 | 2369
+0.0 - 2.0 | 2229
+2.0 - 2.0 | 1945
+3.0 - 1.0 | 1910
+4.0 - 0.0 | 1361
+1.0 - 3.0 | 1095
+0.0 - 3.0 | 1082
+3.0 - 2.0 | 996
